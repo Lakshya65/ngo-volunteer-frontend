@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VolunteerHub — NGO Volunteer Management</title>
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="login-page">
+  <div class="login-wrap">
+    <div class="login-brand">
+      <div class="login-icon">🌱</div>
+      <h1>VolunteerHub</h1>
+      <p>NGO Volunteer Management System</p>
+    </div>
+    <div class="login-card">
+      <h2>Sign in</h2>
+      <div id="login-err" class="alert alert-err" style="display:none"></div>
+      <div class="form-group">
+        <label for="l-email">Email address</label>
+        <input type="email" id="l-email" placeholder="admin@ngo.org" autocomplete="email" />
+      </div>
+      <div class="form-group">
+        <label for="l-pwd">Password</label>
+        <input type="password" id="l-pwd" placeholder="••••••••" autocomplete="current-password" />
+      </div>
+      <button class="btn btn-primary btn-full" id="btn-login">Sign in</button>
+      <p class="login-hint">Demo &nbsp;·&nbsp; <code>admin@ngo.org</code> / <code>Admin@123</code></p>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN APP SHELL -->
+<div id="app" style="display:none">
+  <aside id="sidebar">
+    <div class="s-brand">
+      <div class="s-brand-icon">🌱</div>
+      <div>
+        <div class="s-brand-name">VolunteerHub</div>
+        <div class="s-brand-sub">NGO Management</div>
+      </div>
+    </div>
+    <ul class="s-nav">
+      <li>
+        <a id="nav-dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="14" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/>
+          </svg>
+          Dashboard
+        </a>
+      </li>
+      <li>
+        <a id="nav-volunteers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          Volunteers
+        </a>
+      </li>
+      <li>
+        <a id="nav-add">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="16"/>
+            <line x1="8"  y1="12" x2="16" y2="12"/>
+          </svg>
+          Add volunteer
+        </a>
+      </li>
+      <li>
+        <a id="nav-reports">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="18" y1="20" x2="18" y2="10"/>
+            <line x1="12" y1="20" x2="12" y2="4"/>
+            <line x1="6"  y1="20" x2="6"  y2="14"/>
+          </svg>
+          Reports
+        </a>
+      </li>
+    </ul>
+    <div class="s-footer">
+      <div class="s-user">
+        <div class="s-avatar" id="s-av">A</div>
+        <div>
+          <div class="s-uname" id="s-uname">Admin</div>
+          <div class="s-urole" id="s-urole">admin</div>
+        </div>
+      </div>
+      <a class="s-logout" id="s-logout-btn">Sign out</a>
+    </div>
+  </aside>
+  <main id="content"></main>
+</div>
+
+<div id="toast"></div>
+
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/events.js"></script>
+<script src="js/router.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
